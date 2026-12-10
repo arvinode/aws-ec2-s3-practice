@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS EC2 + S3 Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AWS EC2 + S3 Practice</h1>
+    <p>This page is hosted on <strong>EC2</strong>. The images below come from <strong>S3</strong>.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. EC2 instance</h2>
+      <p class="hint">Filled in by <code>setup.sh</code> when the instance boots.</p>
+      <table id="ec2-info">
+        <tr><th>Instance ID</th><td id="instance-id">-</td></tr>
+        <tr><th>Instance type</th><td id="instance-type">-</td></tr>
+        <tr><th>Availability zone</th><td id="az">-</td></tr>
+        <tr><th>Private IP</th><td id="private-ip">-</td></tr>
+        <tr><th>Public IP</th><td id="public-ip">-</td></tr>
+      </table>
+      <p id="ec2-status" class="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>2. S3 bucket</h2>
+      <p class="hint">Bucket URL is set in <code>config.js</code>.</p>
+      <p>Bucket: <code id="bucket-url">-</code></p>
+      <p id="s3-status" class="status"></p>
+      <div id="gallery" class="gallery"></div>
+    </section>
+  </main>
+
+  <footer>AWS Lab practice project</footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
